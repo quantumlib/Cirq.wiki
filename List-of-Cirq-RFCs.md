@@ -1,10 +1,3 @@
-## Proposed RFCs to review
-- https://tinyurl.com/cirq-compilation-framework-rfc
-- https://tinyurl.com/cirq-gatesets
-- https://tinyurl.com/cirq-custom-channel
-
-***
-
 |Title/Link| Category | Last updated | State | Needs review | 
 |----------|----------|--------------|-------|---------------|
 | [Circuit Operations](https://tinyurl.com/cirq-circuitoperation-rfc)| Classical Flow Control | 2020-10-02 | Implemented |  | 
