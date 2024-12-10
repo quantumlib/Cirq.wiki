@@ -14,8 +14,6 @@
 | [Split ActOnArgs](http://tinyurl.com/split-actonargs) | Misc |  2021-04-01 | Proposed | | 
 | [Cirq packaging strategy](http://bit.do/cirq-packaging-strategy) | Packaging | 2020-12-15| Under implementation| | 
 | [Cirq deep aliasing](https://docs.google.com/document/d/1tQTDla0RNuxB2rMfeQ5YqR6uO-qsqpwz78IlQFyCNlQ/edit) |  Packaging | 2021-03-16| Implemented | |
-| [Cirq community structure](tinyurl.com/cirq-community-structure) | Peopleware | 2020-11-11 | Proposed | !!! |
+| [Cirq community structure](https://tinyurl.com/cirq-community-structure) | Peopleware | 2020-11-11 | Proposed | !!! |
 | [Cirq triage](bit.do/cirq-triage) | Peopleware | 2020-10-05 | Implemented |  | 
-
-
-
+| [Cirq Roadmap 2025](https://docs.google.com/document/d/1sfkOMyxDyZwPeQqvInvysXFqjHT63JB_S4VGh4vxcOI) | Peopleware | 2024-11-21 | Implemented |  |
